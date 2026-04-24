@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gst-launch-1.0 --version)",
+      "Bash(gst-inspect-1.0 mad *)",
+      "Bash(dpkg -l)",
+      "Bash(awk '{print $2, $3}')",
+      "Bash(gst-inspect-1.0)",
+      "Bash(ffmpeg -version)",
+      "Bash(cp /home/abror/IdeaProjects/week13/src/main/resources/com/week/week13/alarm_real.mp3 /home/abror/IdeaProjects/week13/src/main/resources/com/week/week13/alarm.mp3)",
+      "Bash(cp /home/abror/IdeaProjects/week13/src/main/resources/com/week/week13/alarm_real.mp3 /home/abror/IdeaProjects/week13/target/classes/com/week/week13/alarm.mp3)",
+      "Bash(cp /home/abror/IdeaProjects/week13/src/main/resources/com/week/week13/alarm_real.mp3 /home/abror/IdeaProjects/week13/alarm.mp3)",
+      "Bash(rm /home/abror/IdeaProjects/week13/src/main/resources/com/week/week13/alarm_real.mp3)"
+    ]
+  }
+}
